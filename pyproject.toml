@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-ancestry"
+version = "1.0.0"
+description = "See where a paper's ideas came from: reference branches, stakes, blame and merges"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+paper-ancestry = "paper_ancestry.cli:main"
+
+[tool.setuptools]
+packages = ["paper_ancestry"]
